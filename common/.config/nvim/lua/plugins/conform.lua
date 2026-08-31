@@ -31,22 +31,22 @@ require("conform").setup({
     },
   },
   formatters_by_ft = {
-    lua = { "stylua" },
-    -- Conform can also run multiple formatters sequentially
-    python = {
-      "ruff_fix", -- ruff check --fix `https://docs.astral.sh/ruff/linter/`
-      "ruff_format", -- ruff format `https://docs.astral.sh/ruff/formatter/`
-    },
     css = { "prettier" },
+    go = { "goimports", "gofmt" },
     html = { "prettier" },
     javascript = { "prettier" },
     javascriptreact = { "prettier" },
     json = { "jq" },
+    lua = { "stylua" },
     markdown = { "prettier" },
+    python = {
+      "ruff_fix", -- ruff check --fix `https://docs.astral.sh/ruff/linter/`
+      "ruff_format", -- ruff format `https://docs.astral.sh/ruff/formatter/`
+    },
+    sh = { "shellcheck" },
+    toml = { "taplo" },
     typescript = { "prettier" },
     typescriptreact = { "prettier" },
     yaml = { "prettier" },
-    sh = { "shellcheck" },
-    toml = { "taplo" },
   },
 })

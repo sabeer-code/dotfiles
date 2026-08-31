@@ -21,3 +21,6 @@ vim.lsp.enable("taplo") -- https://github.com/neovim/nvim-lspconfig/blob/master/
 
 -- Java
 vim.lsp.enable("jdtls") -- https://github.com/neovim/nvim-lspconfig/blob/master/lsp/jdtls.lua
+
+-- Go
+vim.lsp.enable("gopls") -- https://github.com/neovim/nvim-lspconfig/blob/master/lsp/gopls.lua
